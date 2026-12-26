@@ -38,7 +38,7 @@ Also: QR code to join, important and urgent marks, real pages and maps for an id
 Needs Node.js 22 or newer and a Gemini API key (https://aistudio.google.com/apikey).
 
 ```
-npm install
+npm install --include=dev
 cp .env.example .env     # put your key after GEMINI_API_KEY=
 npm start                # http://localhost:3000
 ```
