@@ -1,0 +1,55 @@
+{
+  "name": "starboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^6.0.0",
+    "@google/genai": "^3.12.0",
+    "@material-symbols/svg-400": "^0.51.0",
+    "express": "^5.3.0",
+    "firebase-admin": "^14.7.0",
+    "flag-icons": "^7.10.0",
+    "livekit-client": "^2.26.3",
+    "livekit-server-sdk": "^2.21.0",
+    "qrcode": "^1.5.4",
+    "selfsigned": "^5.5.0",
+    "tsx": "^4.23.16",
+    "ws": "^8.23.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@fontsource/be-vietnam-pro": "^6.0.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@xyflow/react": "^13.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "scripts": {
+    "prestart": "node scripts/build-if-needed.mjs",
+    "start": "tsx server/index.ts",
+    "prestart:lan": "node scripts/build-if-needed.mjs",
+    "start:lan": "tsx server/index.ts --lan",
+    "dev": "tsx watch --include server --include shared server/index.ts --dev",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "python3 tests/e2e/run.py",
+    "check:api": "tsx scripts/check.ts",
+    "check": "tsx scripts/check.ts"
+  }
+}

@@ -1,0 +1,83 @@
+/* Solo mode. Colours come from styles.css; --s is the planet of the person who listens. */
+.solo { --s: var(--s0); height: 100dvh; display: flex; flex-direction: column; overflow: hidden; }
+.solo .brand small { font-family: var(--font-sans); font-stretch: normal; font-size: 0.85rem; font-weight: 500; letter-spacing: 0; color: var(--text-soft); }
+.solo-stage { flex: 1; min-height: 0; margin: 0 1rem; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); position: relative; isolation: isolate; border-radius: 22px; overflow: hidden; background: radial-gradient(64rem 38rem at 88% -12%, var(--glow-a), transparent 70%), radial-gradient(52rem 32rem at 4% 112%, var(--glow-b), transparent 70%), color-mix(in srgb, var(--well) 50%, transparent); box-shadow: inset 0 0 0 1px var(--line); }
+.solo-cards, .solo-board { min-height: 0; display: flex; flex-direction: column; gap: 0.8rem; padding: 1.1rem 1.3rem 0; }
+.solo-cards { background: var(--column); }
+.solo-head { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; min-height: 2.3rem; }
+.solo-head h1 { margin: 0; font-size: 1.15rem; font-weight: 700; letter-spacing: -0.01em; white-space: nowrap; }
+.solo-head > div { display: flex; gap: 0.5rem; }
+.solo .btn { white-space: nowrap; }
+.solo-scroll { flex: 1; min-height: 0; overflow-y: auto; margin: 0 -0.5rem; padding: 0.1rem 0.5rem 1.2rem; display: flex; flex-direction: column; gap: 0.8rem; }
+.solo-cards form { display: flex; gap: 0.5rem; align-items: center; }
+.solo-ask { display: flex; align-items: center; gap: 0.5rem; background: var(--raised); border: 1px solid var(--line); border-radius: 16px; padding: 0.6rem 0.7rem 0.6rem 1rem; }
+.solo-ask p { flex: 1; margin: 0; font-size: 0.92rem; }
+.solo .btn.danger { background: var(--danger); color: #fff; border-color: transparent; }
+.solo-empty { margin: auto; padding: 1rem; max-width: 25rem; text-align: center; }
+.solo-empty h2 { margin: 0; font-size: 1.35rem; font-weight: 700; letter-spacing: -0.015em; }
+.solo-empty p { margin: 0.5rem 0 0; color: var(--text-soft); line-height: 1.55; }
+
+.solo-card { flex: none; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 0.85rem 1.1rem 1rem; box-shadow: 0 8px 24px -10px var(--shadow); }
+.solo-card.important { background: var(--k0); border-color: color-mix(in oklab, var(--s0) 24%, transparent); }
+.solo-card header { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; }
+.solo-calm { font-weight: 500; color: var(--text-soft); }
+.solo-card time { margin-left: auto; color: var(--text-soft); font-variant-numeric: tabular-nums; }
+.solo-mark { border-radius: 999px; padding: 0.08rem 0.6rem; background: var(--hover); font-weight: 500; }
+.solo-mark.changed { background: color-mix(in oklab, var(--differ) 20%, transparent); color: var(--differ); }
+.solo-point { margin: 0.35rem 0 0; font-size: calc(1.2rem * var(--read, 1)); font-weight: 600; line-height: 1.4; }
+.solo-card dl { margin: 0.5rem 0 0; display: grid; gap: 0.25rem; font-size: calc(1.02rem * var(--read, 1)); line-height: 1.45; }
+.solo-card dl div { display: grid; grid-template-columns: 4.6rem 1fr; }
+.solo-card dt { color: var(--text-soft); }
+.solo-card dd { margin: 0; overflow-wrap: anywhere; }
+.solo-card .btn { margin-top: 0.75rem; background: var(--hover); }
+.solo-card .btn:hover { background: var(--line-strong); }
+.solo-heard { margin: 0.7rem 0 0; font-size: calc(0.93rem * var(--read, 1)); line-height: 1.5; color: var(--text-soft); }
+.solo-talk { flex: none; padding: 0.3rem 0.2rem; font-size: 0.92rem; }
+.solo-talk summary { cursor: pointer; font-weight: 600; }
+.solo-talk p { margin: 0.6rem 0 0; line-height: 1.5; }
+.solo-talk b { font-weight: 500; color: var(--text-soft); margin-right: 0.4rem; }
+
+/* The page */
+.sheet { flex: none; width: 100%; max-width: 50rem; margin: 0 auto; background: var(--raised); border: 1px solid var(--line); border-radius: 10px; padding: 2.4rem 2.8rem 2.8rem; box-shadow: 0 20px 50px -18px var(--shadow); line-height: 1.6; }
+.sheet h2 { margin: 0 0 1.4rem; font-size: 1.75rem; font-weight: 700; letter-spacing: -0.02em; line-height: 1.25; text-wrap: balance; }
+.sheet h3 { margin: 1.5rem 0 0.4rem; font-size: 1.08rem; font-weight: 700; color: var(--p1); }
+.sheet section > ul:not([class]) { margin: 0; padding-left: 1.2rem; list-style: disc; }
+.sheet section > ul:not([class]) li { margin: 0.25rem 0; }
+.sheet ol, .sheet-tree, .sheet-bars { list-style: none; margin: 0; padding: 0; }
+.sheet-diagram h3 { margin-top: 0; margin-bottom: 0.8rem; }
+.sheet-label { font-weight: 600; line-height: 1.4; }
+.sheet-label small { display: block; font-size: 0.85rem; font-weight: 400; color: var(--text-soft); }
+.sheet .sheet-steps { display: flex; flex-wrap: wrap; gap: 0.8rem 2.4rem; }
+.sheet-steps li { position: relative; display: flex; align-items: center; max-width: 13rem; padding: 0.6rem 1rem; border-radius: 14px; background: var(--k1); }
+.sheet-steps li:not(:last-child)::after { content: ''; position: absolute; left: calc(100% + 0.85rem); top: 50%; width: 0.6rem; height: 0.6rem; border: solid var(--text-soft); border-width: 2px 2px 0 0; transform: translateY(-50%) rotate(45deg); }
+.sheet-tree .sheet-tree { margin-left: 0.8rem; }
+.sheet-tree li { position: relative; padding: 0.25rem 0 0.25rem 1.7rem; }
+.sheet-tree li::before { content: ''; position: absolute; left: 0; top: 0; width: 1.1rem; height: 1.05rem; border: solid var(--s1); border-width: 0 0 2px 2px; border-bottom-left-radius: 8px; }
+.sheet-tree li:not(:last-child)::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; border-left: 2px solid var(--s1); }
+.sheet-tree .sheet-tree .sheet-label { font-weight: 400; }
+.sheet-bars { display: grid; gap: 0.7rem; }
+.sheet-bars li { display: grid; grid-template-columns: minmax(7rem, 32%) 1fr; gap: 1rem; align-items: center; }
+.sheet-track { display: flex; align-items: center; gap: 0.6rem; }
+.sheet-track i { height: 1.35rem; min-width: 3px; border-radius: 6px; background: var(--s1); }
+.sheet-track b { font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* control bar */
+.solo-dock { flex: none; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 1.5rem; padding: 0.9rem 1.3rem 1rem; min-height: 5.6rem; }
+.solo-dock p { margin: 0; font-size: 0.9rem; line-height: 1.45; color: var(--text-soft); max-width: 24rem; }
+.solo-controls { display: flex; align-items: center; gap: 0.7rem; }
+.solo-controls .talk { width: 14.5rem; margin: 0; }
+.solo-side { justify-self: end; display: grid; gap: 0.45rem; font-size: 0.9rem; }
+.solo-level { display: flex; align-items: center; gap: 0.7rem; color: var(--text-soft); }
+.solo-level .meter { flex: 1; height: 6px; }
+.solo-level .meter div { background: var(--text-soft); }
+.solo-level .meter div[data-speech='true'] { background: var(--agree); }
+
+/* On paper only the page itself, in the colours of the light theme. */
+@page { margin: 16mm; }
+@media print {
+  .solo { --text: #14182a; --text-soft: #565f7c; --p1: #0b62b2; --s1: #3f8fd8; --k1: #e6f4ff; color: var(--text); }
+  .solo > .topbar, .solo-cards, .solo-board > .solo-head, .solo-dock, .solo .world-net { display: none; }
+  .solo, .solo-stage, .solo-board, .solo-scroll { display: block; height: auto; margin: 0; padding: 0; overflow: visible; background: none; box-shadow: none; }
+  .sheet { max-width: none; padding: 0; border: 0; background: none; box-shadow: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body:has(.solo) { background: #fff; }
+}

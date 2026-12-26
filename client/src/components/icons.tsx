@@ -1,0 +1,78 @@
+/// <reference types="vite/client" />
+// Material Symbols (Google, Apache 2.0), bundled locally.
+import micSvg from '@material-symbols/svg-400/rounded/mic-fill.svg?raw';
+import handSvg from '@material-symbols/svg-400/rounded/back_hand.svg?raw';
+import copySvg from '@material-symbols/svg-400/rounded/content_copy.svg?raw';
+import linkSvg from '@material-symbols/svg-400/rounded/link.svg?raw';
+import gearSvg from '@material-symbols/svg-400/rounded/settings.svg?raw';
+import exitSvg from '@material-symbols/svg-400/rounded/call_end-fill.svg?raw';
+import panelSvg from '@material-symbols/svg-400/rounded/chat.svg?raw';
+import closeSvg from '@material-symbols/svg-400/rounded/close.svg?raw';
+import plusSvg from '@material-symbols/svg-400/rounded/add.svg?raw';
+import minusSvg from '@material-symbols/svg-400/rounded/remove.svg?raw';
+import fitSvg from '@material-symbols/svg-400/rounded/fit_screen.svg?raw';
+import sendSvg from '@material-symbols/svg-400/rounded/send.svg?raw';
+import paletteSvg from '@material-symbols/svg-400/rounded/palette.svg?raw';
+import inviteSvg from '@material-symbols/svg-400/rounded/person_add.svg?raw';
+import summarySvg from '@material-symbols/svg-400/rounded/summarize.svg?raw';
+import waveSvg from '@material-symbols/svg-400/rounded/graphic_eq.svg?raw';
+import createSvg from '@material-symbols/svg-400/rounded/video_call.svg?raw';
+import joinSvg from '@material-symbols/svg-400/rounded/login.svg?raw';
+import projectorSvg from '@material-symbols/svg-400/rounded/present_to_all.svg?raw';
+import backSvg from '@material-symbols/svg-400/rounded/arrow_back.svg?raw';
+import mapSvg from '@material-symbols/svg-400/rounded/location_on-fill.svg?raw';
+import webSvg from '@material-symbols/svg-400/rounded/language.svg?raw';
+import calendarSvg from '@material-symbols/svg-400/rounded/calendar_add_on.svg?raw';
+import printSvg from '@material-symbols/svg-400/rounded/print.svg?raw';
+import hearingSvg from '@material-symbols/svg-400/rounded/hearing.svg?raw';
+import importantSvg from '@material-symbols/svg-400/rounded/star-fill.svg?raw';
+import urgentSvg from '@material-symbols/svg-400/rounded/alarm-fill.svg?raw';
+import yesSvg from '@material-symbols/svg-400/rounded/thumb_up.svg?raw';
+import noSvg from '@material-symbols/svg-400/rounded/thumb_down.svg?raw';
+import pollSvg from '@material-symbols/svg-400/rounded/how_to_vote.svg?raw';
+import checkSvg from '@material-symbols/svg-400/rounded/check_circle-fill.svg?raw';
+import qrSvg from '@material-symbols/svg-400/rounded/qr_code_2.svg?raw';
+import deleteSvg from '@material-symbols/svg-400/rounded/delete.svg?raw';
+import editSvg from '@material-symbols/svg-400/rounded/edit.svg?raw';
+
+const icon = (svg: string) => {
+  const html = { __html: svg.replace(/<svg[^>]*>/, '').replace('</svg>', '') };
+  return function Icon({ size = 22 }: { size?: number }) {
+    return <svg width={size} height={size} viewBox="0 -960 960 960" fill="currentColor" aria-hidden="true" className="shrink-0" dangerouslySetInnerHTML={html} />;
+  };
+};
+
+export const MicIcon = icon(micSvg);
+export const HandIcon = icon(handSvg);
+export const CopyIcon = icon(copySvg);
+export const LinkIcon = icon(linkSvg);
+export const GearIcon = icon(gearSvg);
+export const ExitIcon = icon(exitSvg);
+export const ChatIcon = icon(panelSvg);
+export const CloseIcon = icon(closeSvg);
+export const PlusIcon = icon(plusSvg);
+export const MinusIcon = icon(minusSvg);
+export const FitIcon = icon(fitSvg);
+export const SendIcon = icon(sendSvg);
+export const PaletteIcon = icon(paletteSvg);
+export const InviteIcon = icon(inviteSvg);
+export const SummaryIcon = icon(summarySvg);
+export const WaveIcon = icon(waveSvg);
+export const CreateIcon = icon(createSvg);
+export const JoinIcon = icon(joinSvg);
+export const ProjectorIcon = icon(projectorSvg);
+export const BackIcon = icon(backSvg);
+export const MapIcon = icon(mapSvg);
+export const WebIcon = icon(webSvg);
+export const CalendarIcon = icon(calendarSvg);
+export const PrintIcon = icon(printSvg);
+export const HearingIcon = icon(hearingSvg);
+export const ImportantIcon = icon(importantSvg);
+export const UrgentIcon = icon(urgentSvg);
+export const YesIcon = icon(yesSvg);
+export const NoIcon = icon(noSvg);
+export const PollIcon = icon(pollSvg);
+export const CheckIcon = icon(checkSvg);
+export const QrIcon = icon(qrSvg);
+export const DeleteIcon = icon(deleteSvg);
+export const EditIcon = icon(editSvg);
